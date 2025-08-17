@@ -1,0 +1,16 @@
+@media (max-width: 415px) and (min-width:413px){
+    body{
+        background-color: black;
+    }
+    main{
+        background-color: chartreuse;
+        margin: 5px;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 50px;
+    }
+
+}

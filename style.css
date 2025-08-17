@@ -1,0 +1,25 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    background-color: chartreuse;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+main{
+    background-color: blueviolet;
+    width: 600px;
+    height: 600px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: 200px 200px 100px 20px 80px;
+}
+.filha{
+    height: 80px;
+    width: 80px;
+    background-color: bisque;
+}
